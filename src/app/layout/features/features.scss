@@ -1,0 +1,82 @@
+:host {
+  display: block;
+}
+
+.features {
+  background: #f6f9fc;
+  padding: 5rem 2rem;
+}
+
+.wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h2 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 3rem);
+  font-weight: 900;
+  color: #0b1b2b;
+}
+
+.lead {
+  margin: 1rem auto 3.5rem;
+  max-width: 70ch;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: rgba(11, 27, 43, 0.75);
+}
+
+/* Cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  text-align: left;
+}
+
+.card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 2.2rem;
+  border: 1px solid rgba(11, 27, 43, 0.08);
+  box-shadow: 0 10px 30px rgba(11, 27, 43, 0.06);
+}
+
+.icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  background: #eef6ff;
+  display: grid;
+  place-items: center;
+  margin-bottom: 1.2rem;
+
+  svg {
+    width: 26px;
+    height: 26px;
+    fill: #0b4ea2;
+  }
+}
+
+h3 {
+  margin: 0 0 0.7rem;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0b1b2b;
+}
+
+.card p {
+  margin: 0;
+  color: rgba(11, 27, 43, 0.72);
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

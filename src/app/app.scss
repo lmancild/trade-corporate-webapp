@@ -1,0 +1,38 @@
+/* ========= RESET DURO ========= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  font-family: 'Roboto', sans-serif;
+}
+
+html, body {
+  margin: 0 !important;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+/* Fondo global (si algo se sale, jamás será blanco) */
+html, body {
+  background: #000;
+}
+
+/* Corta cualquier overflow horizontal fantasma */
+html {
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Angular wrappers */
+app-root, app-main-layout {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}

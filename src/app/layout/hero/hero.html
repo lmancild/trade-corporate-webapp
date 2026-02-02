@@ -1,0 +1,18 @@
+<section class="hero" id="inicio">
+  <div
+    class="slide"
+    *ngFor="let slide of slides; let i = index"
+    [class.active]="i === current"
+    [ngStyle]="{ 'background-image': 'url(' + slide.image + ')' }"
+  >
+    <div class="overlay">
+      <div class="content">
+        <h1>{{ slide.title }}</h1>
+        <p>{{ slide.subtitle }}</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="nav prev" (click)="prev()">‹</button>
+  <button class="nav next" (click)="next()">›</button>
+</section>
